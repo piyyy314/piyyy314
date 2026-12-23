@@ -4,7 +4,7 @@
 
 **AI SYSTEMS · CYBERSECURITY · POST-QUANTUM RESEARCH · CLOUD ENGINEERING**
 
-[![Shadow313 NEXUS CI](https://github.com/piyyy314/Shadow313-Nexus/actions/workflows/ci.yml/badge.svg?branch=master)](https://github.com/piyyy314/Shadow313-Nexus/actions/workflows/ci.yml)
+[![Shadow313 NEXUS CI](https://github.com/piyyy314/Shadow313-Nexus/actions/workflows/shadow313-ci.yml/badge.svg?branch=master)](https://github.com/piyyy314/Shadow313-Nexus/actions/workflows/shadow313-ci.yml)
 [![Ghost-Watch CI](https://github.com/piyyy314/ghost-watch-C2-terminal/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/piyyy314/ghost-watch-C2-terminal/actions/workflows/ci.yml)
 [![APEX CodeQL](https://github.com/piyyy314/Ghost-Watch-C2-Terminal-advanced-/actions/workflows/codeql.yml/badge.svg?branch=main)](https://github.com/piyyy314/Ghost-Watch-C2-Terminal-advanced-/actions/workflows/codeql.yml)
 
@@ -19,8 +19,11 @@
 | Area | Canonical workspace | Purpose |
 |---|---|---|
 | Security platform | [Shadow313 NEXUS](https://github.com/piyyy314/Shadow313-Nexus) | Security intelligence, detection engineering, APIs, CLI, and platform integrations |
+| Unified security workspace | [NEXUS OmniSec Unified](https://github.com/piyyy314/NEXUS-OmniSec-Unified) | Consolidated defensive engineering, PQC research, and AI-assisted analysis |
 | Defensive operations UI | [Ghost-Watch C2 Terminal](https://github.com/piyyy314/ghost-watch-C2-terminal) | Host telemetry, defensive analysis, and AI-assisted log triage |
-| PQC and security experiments | [Aegis Post-Quantum](https://github.com/piyyy314/Aegis-Post-Quantum) | Post-quantum cryptography and security research |
+| Simulation and deception lab | [Ghost-Watch Advanced](https://github.com/piyyy314/Ghost-Watch-C2-Terminal-advanced-) | Synthetic telemetry, deception-workflow demonstrations, and cryptography experiments |
+| PQC research | [Aegis Post-Quantum](https://github.com/piyyy314/Aegis-Post-Quantum) · [Aegis Quantum Security Suite](https://github.com/piyyy314/Aegis-Quantum-Security-Suite) · [Aegis Sentinel](https://github.com/piyyy314/aegis-sentinel) | Post-quantum experiments, security validation, and defensive operations |
+| Quantum/cyber workbench | [Quantum Cyber Suite Workbench](https://github.com/piyyy314/Quantum-Cyber-Suite-Workbench) · [Quantum313](https://github.com/piyyy314/Quantum313) | Integrated research workspaces and forensic/security experiments |
 | SATCOM tooling | [SatExpert TSI Core](https://github.com/piyyy314/SatExpert-TSI_CORE) | Satellite communications intelligence and field tooling |
 | Agent engineering | [Personal AI Agent](https://github.com/piyyy314/personal-ai-agent) | Agent orchestration, local/cloud model options, and flight-data analysis |
 | Security research | [Advanced Security Toolkit](https://github.com/piyyy314/Advanced-Security-Toolkit) | Experimental security utilities and lab workflows |
