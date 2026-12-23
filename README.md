@@ -4,7 +4,7 @@
 
 **AI SYSTEMS · CYBERSECURITY · POST-QUANTUM RESEARCH · CLOUD ENGINEERING**
 
-[![Shadow313 NEXUS CI](https://github.com/piyyy314/Shadow313-Nexus/actions/workflows/ci.yml/badge.svg?branch=master)](https://github.com/piyyy314/Shadow313-Nexus/actions/workflows/ci.yml)
+[![Shadow313 NEXUS CI](https://github.com/piyyy314/Shadow313-Nexus/actions/workflows/shadow313-ci.yml/badge.svg?branch=master)](https://github.com/piyyy314/Shadow313-Nexus/actions/workflows/shadow313-ci.yml)
 [![Ghost-Watch CI](https://github.com/piyyy314/ghost-watch-C2-terminal/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/piyyy314/ghost-watch-C2-terminal/actions/workflows/ci.yml)
 [![APEX CodeQL](https://github.com/piyyy314/Ghost-Watch-C2-Terminal-advanced-/actions/workflows/codeql.yml/badge.svg?branch=main)](https://github.com/piyyy314/Ghost-Watch-C2-Terminal-advanced-/actions/workflows/codeql.yml)
 
@@ -18,7 +18,7 @@
 
 | Area | Canonical workspace | Purpose |
 |---|---|---|
-| Security platform | [Shadow313 NEXUS](https://github.com/piyyy314/Shadow313-Nexus) | Security intelligence, detection engineering, APIs, CLI, and platform integrations |
+| Security platform | [Shadow313 NEXUS](https://github.com/piyyy314/Shadow313-Nexus) · [Live site](https://shadow313.com) | Security intelligence, detection engineering, APIs, CLI, and platform integrations |
 | Defensive operations UI | [Ghost-Watch C2 Terminal](https://github.com/piyyy314/ghost-watch-C2-terminal) | Host telemetry, defensive analysis, and AI-assisted log triage |
 | PQC and security experiments | [Aegis Post-Quantum](https://github.com/piyyy314/Aegis-Post-Quantum) | Post-quantum cryptography and security research |
 | SATCOM tooling | [SatExpert TSI Core](https://github.com/piyyy314/SatExpert-TSI_CORE) | Satellite communications intelligence and field tooling |

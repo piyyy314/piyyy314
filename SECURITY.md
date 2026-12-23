@@ -1,21 +1,11 @@
 # Security Policy
 
-## Supported Versions
+This repository is a GitHub profile and portfolio index. It is not a hosted service.
 
-Use this section to tell people about which versions of your project are
-currently being supported with security updates.
+For a vulnerability in a linked project:
 
-| Version | Supported          |
-| ------- | ------------------ |
-| 5.1.x   | :white_check_mark: |
-| 5.0.x   | :x:                |
-| 4.0.x   | :white_check_mark: |
-| < 4.0   | :x:                |
+1. Read that project's own `SECURITY.md` first.
+2. Use GitHub's private vulnerability reporting feature on that project when it is enabled.
+3. Do not publish credentials, private data, exploit details, or unpatched vulnerability information in a public issue.
 
-## Reporting a Vulnerability
-
-Use this section to tell people how to report a vulnerability.
-
-Tell them where to go, how often they can expect to get an update on a
-reported vulnerability, what to expect if the vulnerability is accepted or
-declined, etc.
+If the issue concerns this profile repository itself, use GitHub's private vulnerability reporting when available. Do not assume this repository's policy replaces the policy of any linked project.
